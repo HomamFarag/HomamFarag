@@ -11,7 +11,7 @@ Systems and automation engineer based in Fukuoka, Japan. I build tools that take
 | Project | What it is |
 |---|---|
 | [site-inventory-crawler](https://github.com/HomamFarag/site-inventory-crawler) | Lists every page and downloadable document in a section of a website and exports the inventory to Excel and CSV. Python, Playwright and asyncio, with tests and a demo site. |
-| [kageuchi-arena](https://github.com/HomamFarag/kageuchi-arena) | Browser prototype of a 3v3 MOBA mode with computer-controlled players, AI-vs-AI spectating and a post-match analysis screen. Plain JavaScript on a 2D canvas. |
+| [kageuchi-arena](https://github.com/HomamFarag/kageuchi-arena) | Browser prototype of a 3v3 MOBA mode with computer-controlled players, AI-vs-AI spectating and a post-match analysis screen. Plain JavaScript on a 2D canvas. [Play it here](https://homamfarag.github.io/kageuchi-arena/). |
 | [alf-layla](https://github.com/HomamFarag/alf-layla) | An Arabian Nights action-adventure in the browser, in development. JavaScript and three.js. |
 | [crimson-rift](https://github.com/HomamFarag/crimson-rift) | A dark-fantasy sword action game in a neon city, in development. JavaScript and three.js. |
 
@@ -37,7 +37,7 @@ Code written for employers is not public. Two examples of the kind of work I do:
 | プロジェクト | 内容 |
 |---|---|
 | [site-inventory-crawler](https://github.com/HomamFarag/site-inventory-crawler) | Webサイトの指定範囲にあるページとダウンロード資料をすべて一覧化し、Excel と CSV に出力します。Python・Playwright・asyncio。テストとデモサイトつき。 |
-| [kageuchi-arena](https://github.com/HomamFarag/kageuchi-arena) | 3vs3のMOBAモードのブラウザ試作。コンピュータが操作するプレイヤー、AI同士の観戦、試合後の分析画面つき。素のJavaScriptと2Dキャンバス。 |
+| [kageuchi-arena](https://github.com/HomamFarag/kageuchi-arena) | 3vs3のMOBAモードのブラウザ試作。コンピュータが操作するプレイヤー、AI同士の観戦、試合後の分析画面つき。素のJavaScriptと2Dキャンバス。[ここで遊べます](https://homamfarag.github.io/kageuchi-arena/)。 |
 | [alf-layla](https://github.com/HomamFarag/alf-layla) | ブラウザで動くアラビアンナイトのアクションアドベンチャー（開発中）。JavaScript と three.js。 |
 | [crimson-rift](https://github.com/HomamFarag/crimson-rift) | ネオンの街が舞台のダークファンタジー剣戟アクション（開発中）。JavaScript と three.js。 |
 
